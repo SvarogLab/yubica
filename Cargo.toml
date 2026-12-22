@@ -1,6 +1,6 @@
 [package]
 name = "yubica"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 description = "CLI for managing an offline root CA on a YubiKey PIV slot and signing certificates or CSRs without exposing the root private key"
 license = "MIT OR Apache-2.0"
